@@ -1,0 +1,1 @@
+This is awsome, better than [Page 1](Page1)
